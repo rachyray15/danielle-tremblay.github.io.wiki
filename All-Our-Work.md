@@ -1,4 +1,5 @@
 # Details of Our Work
+## K-Means
 ## Filters
 ### Binary Thresholding
 ### Laplacian Sharpening
@@ -6,4 +7,7 @@
 ### Otsu Thresholding
 ### Noise Image
 ### Voting Binary Hole Filling
+### Editing Volume Pixel Array
 ### Combining Filters
+## Croping
+
