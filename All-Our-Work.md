@@ -64,7 +64,7 @@ So far we decided that the Shot Noise Image Filter combined with Otsu Multiple T
 ## Croping
 To be added...
 
-##Slicelet
+## Slicelet
 Gave our slicelet a conventional wide screen view so that the main view was the 3D view with the option of seeing the other 3 coloured views. 
 We wanted to keep it very simple so there is only an Add Data, Select Input and Apply button. The filters and the filter settings are set inside of the slicelet code. The user will not have access through the slicelet to change these configurations. We believe this will be most useful as a user will simply have to select data and apply segmentation to quickly get desired results.
 
